@@ -8,7 +8,7 @@ The project also implements a rollback mechanism that attempts to restore the pr
 
 ## 📌 Project Overview
 
-AutoHeal demonstrates how DevOps practices can make application deployments more consistent, repeatable, and easier to monitor.
+AutoHeal demonstrates how DevOps practices can make application deployments more consistent, repeatable, and easier to recover.
 
 ### Key Features
 
@@ -146,6 +146,8 @@ autoheal-cicd/
 ├── .dockerignore
 ├── .gitignore
 ├── Jenkinsfile
+├── docs/
+│   └── screenshots/
 └── README.md
 ```
 
